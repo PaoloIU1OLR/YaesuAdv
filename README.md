@@ -1,5 +1,7 @@
 # YaesuAdv - Yaesu CAT web remote for M5Stack Cardputer ADV
 
+![YaesuAdv](docs/cover.jpg)
+
 **YaesuAdv** turns an M5Stack **Cardputer ADV** into a pocket remote for **Yaesu** HF radios.
 Connect the Cardputer to the radio's USB port with one cable: the Cardputer talks CAT to the
 radio and serves a web page that you open on a smartphone, tablet or PC. From the page you
