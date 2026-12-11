@@ -68,6 +68,15 @@ CAT baud rate (automatic or fixed), radio USB port, language.
 **Safety**: the firmware never puts the radio in transmit through CAT (TX1/TX2 blocked),
 keeps DTR low, refuses changes to the CAT RATE menu item and blocks reset / maintenance items.
 
+## Install
+
+Files in [`bin/`](bin) - also on the [IU1OLR web flasher](https://paoloiu1olr.github.io/iu1olr-firmware/) (install from the browser or download for M5Launcher):
+
+| File | Use |
+|---|---|
+| `YaesuAdv_v1.0.bin` | app only - install with **M5Launcher** from the SD card |
+| `YaesuAdv_v1.0_merged.bin` | full image - write at address **0x0** (web flasher / esptool) |
+
 ## Hardware
 
 - M5Stack Cardputer ADV
