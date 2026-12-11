@@ -10,6 +10,14 @@ The radio model and the CAT baud rate are **detected automatically**: nothing to
 
 by **IU1OLR** - YouTube [@iu1olr](https://youtube.com/@iu1olr). Born as [891Adv](https://github.com/PaoloIU1OLR/891adv).
 
+> ### ⚠️ BETA - testers wanted
+> YaesuAdv v1.0 is a **beta**. Only the FT-891 has been tested on a real radio; the other models
+> were written from Yaesu's CAT manuals and **need tests and reports from users**.
+> If you own one of the supported radios, please try it and send a report (working or not!) to
+> **iu1oscarlimaradio@gmail.com** or open a [GitHub issue](https://github.com/PaoloIU1OLR/YaesuAdv/issues).
+> Please include: radio model and firmware version, what works and what does not, and a photo or
+> copy of the **CAT console** (bottom of the web page).
+
 > Not affiliated with Yaesu Musen Co., Ltd. "Yaesu" and the model names are used only to describe compatibility.
 
 ## Supported radios
@@ -23,7 +31,7 @@ by **IU1OLR** - YouTube [@iu1olr](https://youtube.com/@iu1olr). Born as [891Adv]
 | FT-710 | 0800 | 198 | beta |
 
 *beta* = written from Yaesu's CAT Operation Reference Manual, not yet tested on that radio.
-If something does not work, open an issue with a photo of the **CAT console** of the web page.
+If something does not work, write to **iu1oscarlimaradio@gmail.com** or open an issue, with a photo of the **CAT console** of the web page.
 
 **Radio settings:** none. YaesuAdv tries 4800 / 9600 / 19200 / 38400 / 115200 baud until the
 radio answers, and keeps RTS high, so the radio's CAT RTS setting can be either ON or OFF.
